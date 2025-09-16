@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: aa9449e7-c19d-411d-b8e2-f9c5fe982f6f
 management:
-  docChecksum: 77bdddd188d0778dc73b7f7906e1677c
+  docChecksum: addaf2dfdac23cef2e234b64492b9c90
   docVersion: 0.0.3
   speakeasyVersion: 1.531.4
   generationVersion: 2.570.4
-  releaseVersion: 0.17.0
-  configChecksum: 6af8bfee0a68b4f46af0597435d34c6f
+  releaseVersion: 0.17.1
+  configChecksum: fcd89cc883bd0b36fee2c158536f6b0f
   repoURL: https://github.com/LukeHagar/plexruby.git
   repoSubDirectory: .
   installationURL: https://github.com/LukeHagar/plexruby
@@ -2007,7 +2007,7 @@ examples:
           width: 110
           height: 165
           opacity: 643869
-          blur: 4000
+          blur: 0
           minSize: 1
           upscale: 0
           url: "/library/metadata/49564/thumb/1654258204"
@@ -2268,6 +2268,7 @@ examples:
   getPin:
     "":
       parameters:
+        query: {}
         header:
           X-Plex-Client-Identifier: "3381b62b-9ab7-4e37-827b-203e9809eb58"
           X-Plex-Product: "Plex for Roku"

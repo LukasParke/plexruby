@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Errors
       GET_WATCH_LIST_UNAUTHORIZED_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
       # Unauthorized - Returned if the X-Plex-Token is missing from the header or query.

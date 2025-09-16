@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Errors
       GET_WATCH_LIST_ERRORS_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
 

@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Operations
       GET_WATCH_LIST_RESPONSE_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
 

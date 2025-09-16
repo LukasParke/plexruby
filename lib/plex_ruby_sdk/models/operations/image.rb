@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Operations
       IMAGE_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
 

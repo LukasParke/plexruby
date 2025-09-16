@@ -17,7 +17,7 @@ module PlexRubySDK
     
     # GET_WATCH_LIST_SERVERS contains the list of server urls available to the SDK.
     GET_WATCH_LIST_SERVERS = [
-      'https://metadata.provider.plex.tv', # The plex metadata provider server
+      'https://discover.provider.plex.tv', # The plex discover provider server
     ].freeze
     # API Calls that perform operations with Plex Media Server Watchlists
     # 

@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Operations
       INCLUDE_EXTERNAL_MEDIA_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
       # IncludeExternalMedia - include external media in the results

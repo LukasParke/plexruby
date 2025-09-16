@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Errors
       GET_WATCH_LIST_BAD_REQUEST_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
       # Bad Request - A parameter was not specified, or was specified incorrectly.

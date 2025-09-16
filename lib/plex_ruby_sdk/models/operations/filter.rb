@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Operations
       FILTER_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
       # Filter - Filter

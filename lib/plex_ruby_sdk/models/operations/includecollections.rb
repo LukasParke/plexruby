@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Operations
       INCLUDE_COLLECTIONS_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
       # IncludeCollections - include collections in the results

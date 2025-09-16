@@ -8,7 +8,7 @@ module PlexRubySDK
   module Models
     module Operations
       LIBTYPE_SERVERS = [
-        'https://metadata.provider.plex.tv'
+        'https://discover.provider.plex.tv'
       ].freeze
     
       # Libtype - The type of library to filter. Can be "movie" or "show", or all if not present.
